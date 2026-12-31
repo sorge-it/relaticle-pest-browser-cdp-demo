@@ -1,3 +1,47 @@
+# Technical demo of pest-plugin-browser-cdp
+
+> [!IMPORTANT]
+> **This is not the Relaticle repository.** This fork is only a technical demo. It shows what
+> [pest-plugin-browser-cdp](https://github.com/sorge-it/pest-plugin-browser-cdp) can do with the
+> browser tests of a real project.
+>
+> Do not install Relaticle from here: the project itself is at
+> **[relaticle/relaticle](https://github.com/relaticle/relaticle)**. This fork is not affiliated with Relaticle or
+> endorsed by it.
+
+The demo runs the browser tests of Relaticle twice: with
+[pest-plugin-browser](https://github.com/pestphp/pest-plugin-browser), and with
+pest-plugin-browser-cdp, which needs no Node and no Playwright. Each run shows which tests pass with
+each package, and the time, CPU and memory of both.
+
+- [The runs](https://github.com/sorge-it/relaticle-pest-browser-cdp-demo/actions/workflows/browser-tests.yml)
+- [How it works, and how to run it yourself](.github/browser-tests/README.md)
+- [What the fork changes](https://github.com/sorge-it/relaticle-pest-browser-cdp-demo/compare/ddd99262d718472d552a4c88b65dcdc5baf35c40...pest-plugin-browser-cdp)
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+---
+
+<h1 align="center">↓ The original README of Relaticle ↓</h1>
+
+---
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
 <p align="center">
   <a href="https://relaticle.com">
     <img src="https://relaticle.com/brand/logomark.svg" width="100px" alt="Relaticle logo" />

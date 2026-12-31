@@ -90,12 +90,12 @@
         "mockery/mockery": "^1.6",
         "nunomaduro/collision": "^8.0",
         "pestphp/pest": "dev-tia-warmup-worktrees-5x-2 as 5.3.7",
-        "pestphp/pest-plugin-browser": "^5.0",
         "pestphp/pest-plugin-evals": "^5.1",
         "pestphp/pest-plugin-laravel": "^5.0",
         "pestphp/pest-plugin-rector": "^5.0",
         "pestphp/pest-plugin-type-coverage": "^5.0",
         "rector/rector": "^2.0",
+        "sorge-it/pest-plugin-browser-cdp": "^1.2",
         "spatie/guidelines-skills": "dev-main",
         "spatie/laravel-login-link": "^1.3"
     },
